@@ -1,14 +1,12 @@
-# PoliticalAdvertisingAppeals
-
 # Do Explicit Racial Appeals in Political Advertising Matter? (The Threat Study)
 
-PLAP 4180 · University of Virginia · Fall 2026
+Parker Cullen ·· PLAP 4180 · University of Virginia · Fall 2026
 
 ## About the study
 
 On October 2nd, 2026, Mike Rogers ran the attack ad, *Threat*, claiming that Abdul El-Sayed’s “family was linked to the Muslim Brotherhood and Al-Qaeda.” The 30-second political advertisement in the 2026 Michigan Senate race pictured El-Sayed next to Osama Bin Laden with an AK-47.
 
-Former Obama speechwriter Jon Favreau describes these two differing styles of racial appeal in political advertisements as the bullhorn zone and the dog whistle zone. Favreau argues that racial appeals in political advertising are only effective in the dog whistle zone. Once viewers perceive the racial appeal, the message enters the bullhorn zone and becomes taboo. This research addresses which prediction holds today: Favreau’s Dog Whistle Theory or Valentino’s 2018 theory that explicit appeals are no longer rejected.
+Former Obama speechwriter Jon Favreau describes the twp styles of racial appeal in political advertisements (explicit vs. implicit racial appeals) as the bullhorn zone and the dog whistle zone. Favreau argues that racial appeals in political advertising are only effective in the dog whistle zone. Once viewers perceive the racial appeal, the message enters the bullhorn zone and becomes taboo. This research addresses which prediction holds today: Favreau’s Dog Whistle Theory or Valentino’s 2018 theory that explicit appeals are no longer rejected.
 
 ## Research question
 
@@ -32,11 +30,10 @@ The study is a survey experiment conducted on Qualtrics with 152 University of V
 
 Participants completed a pre-treatment survey to record potential confounding variables, such as gender and political orientation. After watching the assigned video, participants completed a questionnaire designed to gauge racial prejudice. Responses to the seven statements were averaged into a single prejudice score, with five statements reversed so that higher scores always indicate greater prejudice. The Cronbach’s alpha of the seven statements was α = .72.
 
-To test whether the survey results supported my three hypotheses, I conducted a Welch t-test to compare the average responses of the explicit and implicit treatment groups. Additionally, I conducted an ANOVA across all three treatment groups to test whether the groups, including the control, differed on each outcome, beyond simply comparing the explicit and implicit groups.
+To test whether the survey results supported my three hypotheses, I conducted a Welch t-test to compare the average responses of the explicit and implicit treatment groups. Additionally, I conducted an ANOVA across all three treatment groups to test whether the groups, including the control, differed on each outcome, beyond simply comparing the explicit and implicit groups. After conducting the Welch t-test, I ran a robustness test to confirm that the results did not differ across liberal-leaning (1–4 score) and moderate/conservative-leaning (5–10) participants. Seven participants failed the attention check; removing their responses did not change the results (p = .41 for H1).
 
 ## Results
-
- Average responses by video condition
+Average responses by video condition
 
 | Outcome (1–5) | Explicit (n = 51) | Implicit (n = 49) | Control (n = 52) | Explicit vs. implicit |
 |---|---|---|---|---|
@@ -50,7 +47,9 @@ These findings support the possibility that ads in the bullhorn zone no longer b
 
 ## Code
 
-I conducted these tests in Python in a Google Colab notebook. The code used to create these visualizations is posted in this repository.
+I conducted these tests in Python in a Google Colab notebook, with coding assistance from Claude Opus 5.5. The notebookposted in this repository, contains the ANOVAs, Welch t-tests, Cronbach's alpha measure, Cohen's d, robustness checks, as well as, visualizations of the survey results. 
+
+The notebook: [Do_Explicit_Racial_Appeals_Matter_.ipynb](Do_Explicit_Racial_Appeals_Matter_.ipynb)
 
 ## Data
 
