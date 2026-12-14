@@ -36,7 +36,7 @@ To test whether the survey results supported my three hypotheses, I conducted a 
 
 ## Results
 
-Table 2. Average responses by video condition
+ Average responses by video condition
 
 | Outcome (1–5) | Explicit (n = 51) | Implicit (n = 49) | Control (n = 52) | Explicit vs. implicit |
 |---|---|---|---|---|
