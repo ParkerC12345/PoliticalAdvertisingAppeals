@@ -54,3 +54,13 @@ The notebook: [Do_Explicit_Racial_Appeals_Matter_.ipynb](Do_Explicit_Racial_Appe
 ## Data
 
 To maintain the confidentiality agreement with survey participants, raw survey data is not published or available.
+
+## References
+
+Freedman, P. (2026, October 14). Dog Whistle Zone vs. Bullhorn Zone Lecture. PLAP 4180, University of Virginia. 
+
+Mendelberg, T. (1997). Executing Hortons: Racial crime in the 1988 presidential campaign. The Public Opinion Quarterly, 61(1), 134 -157.
+
+Valentino, N. A., Hutchings, V. L., & White, I. K. (2002). Cues that matter: How political ads prime racial attitudes during campaigns. American Political Science Review, 96(1), 75-90. https://doi.org/10.1017/s0003055402004240
+
+Valentino, N. A., Neuner, F. G., & Vandenbroek, L. M. (2018). The changing norms of racial political rhetoric and the end of racial priming. The Journal of Politics, 80(3), 757-771. https://doi.org/10.1086/694845
