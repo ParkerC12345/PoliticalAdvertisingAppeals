@@ -1,12 +1,12 @@
 # Do Explicit Racial Appeals in Political Advertising Matter? (The Threat Study)
 
-Parker Cullen ·· PLAP 4180 · University of Virginia · Fall 2026
+Parker Cullen · PLAP 4180 · University of Virginia · Fall 2026
 
 ## About the study
 
 On October 2nd, 2026, Mike Rogers ran the attack ad, *Threat*, claiming that Abdul El-Sayed’s “family was linked to the Muslim Brotherhood and Al-Qaeda.” The 30-second political advertisement in the 2026 Michigan Senate race pictured El-Sayed next to Osama Bin Laden with an AK-47.
 
-Former Obama speechwriter Jon Favreau describes the twp styles of racial appeal in political advertisements (explicit vs. implicit racial appeals) as the bullhorn zone and the dog whistle zone. Favreau argues that racial appeals in political advertising are only effective in the dog whistle zone. Once viewers perceive the racial appeal, the message enters the bullhorn zone and becomes taboo. This research addresses which prediction holds today: Favreau’s Dog Whistle Theory or Valentino’s 2018 theory that explicit appeals are no longer rejected.
+Former Obama speechwriter Jon Favreau describes the two styles of racial appeal in political advertisements (explicit vs. implicit racial appeals) as the bullhorn zone and the dog whistle zone. Favreau argues that racial appeals in political advertising are only effective in the dog whistle zone. Once viewers perceive the racial appeal, the message enters the bullhorn zone and becomes taboo. This research addresses which prediction holds today: Favreau’s Dog Whistle Theory or Valentino’s 2018 theory that explicit appeals are no longer rejected.
 
 ## Research question
 
@@ -14,7 +14,7 @@ Is there a statistically significant difference in racial attitudes toward Musli
 
 ## Hypotheses
 
-In the Threat study, I hypothesized that individuals exposed to political advertisements with explicit racial appeals would:
+In the Threat Study, I hypothesized that individuals exposed to political advertisements with explicit racial appeals would:
 
 - **(H1)** be less likely than individuals exposed to advertisements with implicit racial appeals to display racial prejudice after viewing the advertisement;
 - **(H2)** recognize the racial prejudice in the advertisements more frequently than individuals exposed to advertisements with implicit racial appeals; and
@@ -28,7 +28,7 @@ The study is a survey experiment conducted on Qualtrics with 152 University of V
 2. a remake of the *Threat* advertisement containing only implied racial appeals, and
 3. a nature video (control).
 
-Participants completed a pre-treatment survey to record potential confounding variables, such as gender and political orientation. After watching the assigned video, participants completed a questionnaire designed to gauge racial prejudice. Responses to the seven statements were averaged into a single prejudice score, with five statements reversed so that higher scores always indicate greater prejudice. The Cronbach’s alpha of the seven statements was α = .72.
+Participants completed a pre-treatment survey to record potential confounding variables, such as gender and political orientation. After watching the assigned video, participants completed a questionnaire designed to gauge racial prejudice. Responses to the seven statements were averaged into a single prejudice score, with five statements reversed so that higher scores always indicate greater prejudice. The Cronbach’s alpha of the seven statements was α = .72. This measures internal consistency, how consistently responses to the statements move together.
 
 To test whether the survey results supported my three hypotheses, I conducted a Welch t-test to compare the average responses of the explicit and implicit treatment groups. Additionally, I conducted an ANOVA across all three treatment groups to test whether the groups, including the control, differed on each outcome, beyond simply comparing the explicit and implicit groups. After conducting the Welch t-test, I ran a robustness test to confirm that the results did not differ across liberal-leaning (1–4 score) and moderate/conservative-leaning (5–10) participants. Seven participants failed the attention check; removing their responses did not change the results (p = .41 for H1).
 
@@ -47,7 +47,7 @@ These findings support the possibility that ads in the bullhorn zone no longer b
 
 ## Code
 
-I conducted these tests in Python in a Google Colab notebook, with coding assistance from Claude Opus 5.5. The notebookposted in this repository, contains the ANOVAs, Welch t-tests, Cronbach's alpha measure, Cohen's d, robustness checks, as well as, visualizations of the survey results. 
+I conducted these tests in Python in a Google Colab notebook, with coding assistance from Claude Opus 5.5. The notebook posted in this repository, contains the ANOVAs, Welch t-tests, Cronbach's alpha measure, Cohen's d, robustness checks, as well as visualizations of the survey results. 
 
 The notebook: [Do_Explicit_Racial_Appeals_Matter_.ipynb](Do_Explicit_Racial_Appeals_Matter_.ipynb)
 
